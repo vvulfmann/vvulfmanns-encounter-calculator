@@ -1,0 +1,26 @@
+{
+  "VVEC": {
+    "Title": "Encounter Calculator",
+    "Error": {
+      "GMOnly": "Only the GM can use the Encounter Calculator.",
+      "NoMonsters": "Select at least one monster token first."
+    },
+    "Prompt": { "Title": "Party information", "Size": "Party size", "Level": "Party level", "Calculate": "Calculate" },
+    "Rating": { "low": "Low", "moderate": "Moderate", "high": "High", "beyond": "Beyond High" },
+    "TotalXP": "{xp} XP of monsters",
+    "Left": "{xp} XP left",
+    "Over": "{xp} XP over",
+    "Column": { "Difficulty": "Difficulty", "Budget": "Budget", "Room": "Room", "Monster": "Monster", "Ally": "Ally", "CR": "CR", "XP": "XP" },
+    "Warning": {
+      "manyCreatures": "More than two monsters per character.",
+      "highCR": "A monster's CR is above the party's level.",
+      "manyCRZero": "Three or more CR 0 monsters."
+    },
+    "Party": "Party",
+    "TypedParty": "{size} characters, level {level}",
+    "Character": "{name} (level {level})",
+    "IncludeAllies": "Add allies' XP to the budgets",
+    "AllyXP": "Allies add {xp} XP to each budget.",
+    "NoAllies": "No friendly NPCs selected."
+  }
+}

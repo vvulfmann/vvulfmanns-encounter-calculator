@@ -1,0 +1,56 @@
+<div class="vvec-body">
+  <header class="vvec-rating vvec-{{rating}}">
+    <h2>{{ratingLabel}}</h2>
+    <p>{{total}}</p>
+  </header>
+
+  <table class="vvec-budgets">
+    <thead>
+      <tr><th>{{localize "VVEC.Column.Difficulty"}}</th><th>{{localize "VVEC.Column.Budget"}}</th><th>{{localize "VVEC.Column.Room"}}</th></tr>
+    </thead>
+    <tbody>
+      {{#each budgets}}
+      <tr class="{{#if current}}vvec-current{{/if}}">
+        <td>{{label}}</td><td>{{budget}}</td><td class="{{#if over}}vvec-over{{/if}}">{{left}}</td>
+      </tr>
+      {{/each}}
+    </tbody>
+  </table>
+
+  {{#if warnings.length}}
+  <ul class="vvec-warnings">
+    {{#each warnings}}<li><i class="fa-solid fa-triangle-exclamation" inert></i> {{this}}</li>{{/each}}
+  </ul>
+  {{/if}}
+
+  <table>
+    <thead>
+      <tr><th>{{localize "VVEC.Column.Monster"}}</th><th>{{localize "VVEC.Column.CR"}}</th><th>{{localize "VVEC.Column.XP"}}</th></tr>
+    </thead>
+    <tbody>
+      {{#each monsters}}<tr><td>{{name}}</td><td>{{cr}}</td><td>{{xp}}</td></tr>{{/each}}
+    </tbody>
+  </table>
+
+  <p><strong>{{localize "VVEC.Party"}}</strong>
+    {{#each party}}<span class="vvec-chip">{{this}}</span>{{/each}}
+  </p>
+
+  <label class="vvec-allies">
+    <input type="checkbox" name="includeAllies" {{checked includeAllies}}>
+    {{localize "VVEC.IncludeAllies"}}
+  </label>
+  {{#if allies.length}}
+  <table class="{{#unless includeAllies}}vvec-ignored{{/unless}}">
+    <thead>
+      <tr><th>{{localize "VVEC.Column.Ally"}}</th><th>{{localize "VVEC.Column.CR"}}</th><th>{{localize "VVEC.Column.XP"}}</th></tr>
+    </thead>
+    <tbody>
+      {{#each allies}}<tr><td>{{name}}</td><td>{{cr}}</td><td>{{xp}}</td></tr>{{/each}}
+    </tbody>
+  </table>
+  {{#if allyNote}}<p class="hint">{{allyNote}}</p>{{/if}}
+  {{else}}
+  <p class="hint">{{localize "VVEC.NoAllies"}}</p>
+  {{/if}}
+</div>

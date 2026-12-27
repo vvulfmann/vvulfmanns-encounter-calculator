@@ -1,2 +1,37 @@
-# vvulfmanns-encounter-calculator
-Encounter calculator for D&amp;D 5.5e.
+# VVulfmann's Encounter Calculator
+
+Select tokens, run a macro, and see how hard the fight is using the 2024 XP budget rules.
+
+## Installation
+
+In Foundry's **Add-on Modules** tab, choose **Install Module** and paste this manifest URL:
+
+```
+https://github.com/vvulfmann/vvulfmanns-encounter-calculator/releases/latest/download/module.json
+```
+
+Requires Foundry VTT v14 and the dnd5e system 6.0 or newer.
+
+## Usage
+
+1. Turn on the module, open the **VVulfmann's Encounter Calculator** compendium, and drag the
+   **Encounter Calculator** macro to your hotbar.
+2. Select the monster tokens. Select your characters too if you have them on the map.
+3. Run the macro.
+
+If no characters are selected, it asks for the party size and level.
+
+The window shows the total monster XP, the Low, Moderate and High budgets for your party, and each creature
+counted. A fight over the High budget shows as **Beyond High**. Run the macro again after you change your
+selection.
+
+A few things to know:
+
+- Friendly NPCs are not counted as monsters. Tick **Add allies' XP to the budgets** to add the XP of each
+  selected friendly NPC to the budgets.
+- Hostile, neutral and secret NPCs are counted as monsters.
+- Only the GM can use it.
+
+## License
+
+MIT
