@@ -15,14 +15,14 @@ Requires Foundry VTT v14 and the dnd5e system 6.0 or newer.
 ## Usage
 
 1. Turn on the module, open the **VVulfmann's Encounter Calculator** compendium, and drag the
-   **Encounter Calculator** macro to your hotbar.
+   **VVulfmann's Encounter Calculator** macro to your hotbar.
 2. Select the monster tokens. Select your characters too if you have them on the map.
 3. Run the macro.
 
 If no characters are selected, it asks for the party size and level.
 
 The window shows the total monster XP, the Low, Moderate and High budgets for your party, and each creature
-counted. A fight over the High budget shows as **Beyond High**. Run the macro again after you change your
+counted. A fight over the High budget shows as **Extreme**. Run the macro again after you change your
 selection.
 
 A few things to know:
@@ -31,7 +31,7 @@ A few things to know:
   selected friendly NPC to the budgets.
 - Hostile, neutral and secret NPCs are counted as monsters.
 - Vehicles, groups and characters on hostile tokens are listed as not counted.
-- A monster with no CR adds no XP, and the window says so.
+- Monsters missing CR are not counted in the XP budget, and the window says so.
 - Only the GM can use it.
 
 If you dragged the macro to your hotbar before an update, drag it again to get the newest version.

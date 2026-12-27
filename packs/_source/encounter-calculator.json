@@ -1,7 +1,7 @@
 {
   "_id": "vvecCalculator01",
   "_key": "!macros!vvecCalculator01",
-  "name": "Encounter Calculator",
+  "name": "VVulfmann's Encounter Calculator",
   "type": "script",
   "scope": "global",
   "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",

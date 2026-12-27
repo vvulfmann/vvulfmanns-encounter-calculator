@@ -1,7 +1,7 @@
 {
   "id": "vvulfmanns-encounter-calculator",
   "title": "VVulfmann's Encounter Calculator",
-  "description": "Select tokens, run the macro, and see the 2024 XP difficulty of the encounter.",
+  "description": "Select tokens on the map, then use the macro to calculate the encounter difficulty.",
   "version": "0.1.0",
   "authors": [{ "name": "VVulfmann", "url": "https://github.com/vvulfmann" }],
   "compatibility": { "minimum": "14", "verified": "14.371" },
