@@ -11,6 +11,5 @@
 #vvec-results .vvec-current td { font-weight: bold; }
 #vvec-results .vvec-over { color: #c0392b; }
 #vvec-results .vvec-warnings { list-style: none; margin: 0; padding: 0; }
-#vvec-results .vvec-chip { display: inline-block; margin-left: 0.5rem; }
 #vvec-results .vvec-allies { display: flex; align-items: center; gap: 0.4rem; }
 #vvec-results .vvec-ignored { opacity: 0.55; }

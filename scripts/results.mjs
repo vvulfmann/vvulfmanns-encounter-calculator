@@ -58,8 +58,8 @@ export class EncounterResults extends HandlebarsApplicationMixin(ApplicationV2) 
       warnings: result.warnings.map(w => localize(`VVEC.Warning.${w}`)),
       monsters: monsters.map(describe),
       party: typedParty
-        ? [format(typedParty.size === 1 ? "VVEC.TypedPartyOne" : "VVEC.TypedParty", typedParty)]
-        : party.map(p => format("VVEC.Character", p)),
+        ? [{ name: format(typedParty.size === 1 ? "VVEC.TypedPartyOne" : "VVEC.TypedParty", typedParty), level: typedParty.level }]
+        : party,
       allies: allies.map(describe),
       includeAllies,
       skipped: skipped.join(", "),

@@ -10,7 +10,7 @@
     "TotalXP": "{xp} XP",
     "Left": "{xp} XP remaining",
     "Over": "{xp} XP over budget",
-    "Column": { "Difficulty": "Difficulty", "Budget": "Budget", "Room": "Difference", "Monster": "Monster", "Ally": "Ally", "CR": "CR", "XP": "XP" },
+    "Column": { "Difficulty": "Difficulty", "Budget": "Budget", "Room": "Difference", "Monster": "Monster", "Ally": "Ally", "CR": "CR", "XP": "XP", "Level": "Level" },
     "Warning": {
       "noCR": "Monsters missing CR are not counted in the XP budget.",
       "manyCreatures": "More than two monsters per character.",
@@ -18,10 +18,9 @@
       "manyCRZero": "Three or more CR 0 monsters."
     },
     "Party": "Party",
-    "TypedParty": "{size} characters, level {level}",
-    "TypedPartyOne": "1 character, level {level}",
+    "TypedParty": "{size} characters",
+    "TypedPartyOne": "1 character",
     "NotCounted": "Not counted:",
-    "Character": "{name} (level {level})",
     "IncludeAllies": "Add allies' XP to the budgets",
     "AllyXP": "Allies add {xp} XP to each budget.",
     "NoAllies": "No friendly NPCs selected."
