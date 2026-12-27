@@ -36,6 +36,8 @@
     {{#each party}}<span class="vvec-chip">{{this}}</span>{{/each}}
   </p>
 
+  {{#if skipped}}<p class="hint">{{localize "VVEC.NotCounted"}} {{skipped}}</p>{{/if}}
+
   <label class="vvec-allies">
     <input type="checkbox" name="includeAllies" {{checked includeAllies}}>
     {{localize "VVEC.IncludeAllies"}}

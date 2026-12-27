@@ -6,7 +6,8 @@
 #vvec-results .vvec-moderate { --vvec-tone: #c89b1d; }
 #vvec-results .vvec-high { --vvec-tone: #d9701e; }
 #vvec-results .vvec-beyond { --vvec-tone: #c0392b; }
-#vvec-results td, #vvec-results th { text-align: left; padding: 0.2rem 0.5rem; }
+#vvec-results td, #vvec-results th { text-align: left; padding: 0.2rem 0.5rem; overflow-wrap: anywhere; }
+#vvec-results td:not(:first-child), #vvec-results th:not(:first-child) { overflow-wrap: normal; white-space: nowrap; }
 #vvec-results .vvec-current td { font-weight: bold; }
 #vvec-results .vvec-over { color: #c0392b; }
 #vvec-results .vvec-warnings { list-style: none; margin: 0; padding: 0; }

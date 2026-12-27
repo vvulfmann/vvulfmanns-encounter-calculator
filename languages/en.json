@@ -12,12 +12,15 @@
     "Over": "{xp} XP over",
     "Column": { "Difficulty": "Difficulty", "Budget": "Budget", "Room": "Room", "Monster": "Monster", "Ally": "Ally", "CR": "CR", "XP": "XP" },
     "Warning": {
+      "noCR": "A monster has no CR, so it adds no XP.",
       "manyCreatures": "More than two monsters per character.",
       "highCR": "A monster's CR is above the party's level.",
       "manyCRZero": "Three or more CR 0 monsters."
     },
     "Party": "Party",
     "TypedParty": "{size} characters, level {level}",
+    "TypedPartyOne": "1 character, level {level}",
+    "NotCounted": "Not counted:",
     "Character": "{name} (level {level})",
     "IncludeAllies": "Add allies' XP to the budgets",
     "AllyXP": "Allies add {xp} XP to each budget.",

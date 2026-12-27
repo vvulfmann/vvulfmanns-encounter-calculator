@@ -67,4 +67,17 @@ test("tokens are sorted by type and disposition", () => {
   assert.deepEqual(sorted.monsters.map(m => m.name), ["Wolf", "Stranger", "Secret"]);
   assert.deepEqual(sorted.allies.map(m => m.name), ["Ireena"]);
   assert.deepEqual(sorted.party, [{ name: "Thorn", level: 8 }]);
+  assert.deepEqual(sorted.skipped, ["Cart", "no actor"]);
+});
+
+test("hostile characters are not the party, and level 0 counts as 1", () => {
+  const pc = (name, disposition, level) => ({ name, document: { disposition }, actor: { type: "character", system: { details: { level } } } });
+  const sorted = sortTokens([pc("Double", -1, 9), pc("New", 1, 0), pc("Charmed", 0, 3)]);
+  assert.deepEqual(sorted.party, [{ name: "New", level: 1 }, { name: "Charmed", level: 3 }]);
+  assert.deepEqual(sorted.skipped, ["Double"]);
+});
+
+test("a monster with no CR is flagged", () => {
+  const result = calculate({ monsters: [{ cr: null, xp: 0 }], party: uniformParty(4, 5), table });
+  assert.deepEqual(result.warnings, ["noCR"]);
 });

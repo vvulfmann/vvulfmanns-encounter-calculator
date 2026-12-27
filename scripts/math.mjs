@@ -2,25 +2,29 @@
 
 export const TIERS = ["low", "moderate", "high"];
 
-/** Token disposition of a friendly creature (CONST.TOKEN_DISPOSITIONS.FRIENDLY). */
+/** Token dispositions (CONST.TOKEN_DISPOSITIONS). */
 const FRIENDLY = 1;
+const HOSTILE = -1;
 
 /**
- * Sort selected tokens into monsters, party characters and allies.
- * Friendly NPCs are allies; every other NPC (hostile, neutral or secret) is a monster.
+ * Sort selected tokens into monsters, party characters, allies and names that are not counted.
+ * Friendly NPCs are allies; every other NPC (hostile, neutral or secret) is a monster. Characters are
+ * the party unless their token is hostile. Vehicles, groups and the like are not counted.
  */
 export function sortTokens(tokens) {
-  const result = { monsters: [], party: [], allies: [] };
+  const result = { monsters: [], party: [], allies: [], skipped: [] };
   for (const token of tokens) {
     const actor = token.actor;
-    if (!actor) continue;
-    const name = token.name ?? actor.name;
-    if (actor.type === "character") {
-      result.party.push({ name, level: actor.system.details.level });
-    } else if (actor.type === "npc") {
+    const name = token.name ?? actor?.name;
+    const disposition = token.document?.disposition ?? token.disposition;
+    if (actor?.type === "character" && disposition !== HOSTILE) {
+      // A character with no class yet has level 0; budgets start at level 1.
+      result.party.push({ name, level: clampLevel(actor.system.details.level) });
+    } else if (actor?.type === "npc") {
       const creature = { name, cr: actor.system.details.cr, xp: actor.system.details.xp?.value ?? 0 };
-      const disposition = token.document?.disposition ?? token.disposition;
       result[disposition === FRIENDLY ? "allies" : "monsters"].push(creature);
+    } else {
+      result.skipped.push(name);
     }
   }
   return result;
@@ -56,6 +60,8 @@ export function calculate({ monsters, party, allies = [], includeAllies = false,
   const rating = TIERS.find(tier => totalXP <= budgets[tier]) ?? "beyond";
 
   const warnings = [];
+  // Without a CR the system gives no XP, so the total is lower than the fight really is.
+  if (monsters.some(m => m.cr === null || m.cr === undefined)) warnings.push("noCR");
   if (monsters.length > 2 * levels.length) warnings.push("manyCreatures");
   const partyLevel = Math.round(levels.reduce((a, b) => a + b, 0) / levels.length);
   if (monsters.some(m => m.cr > partyLevel)) warnings.push("highCR");

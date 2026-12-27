@@ -4,7 +4,7 @@
   "name": "Encounter Calculator",
   "type": "script",
   "scope": "global",
-  "img": "icons/svg/combat.svg",
+  "img": "icons/magic/death/skull-horned-goat-pentagram-red.webp",
   "command": "game.modules.get(\"vvulfmanns-encounter-calculator\").api.calculateEncounter();",
   "ownership": { "default": 0 },
   "folder": null,

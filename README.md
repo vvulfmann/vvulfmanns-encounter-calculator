@@ -30,7 +30,11 @@ A few things to know:
 - Friendly NPCs are not counted as monsters. Tick **Add allies' XP to the budgets** to add the XP of each
   selected friendly NPC to the budgets.
 - Hostile, neutral and secret NPCs are counted as monsters.
+- Vehicles, groups and characters on hostile tokens are listed as not counted.
+- A monster with no CR adds no XP, and the window says so.
 - Only the GM can use it.
+
+If you dragged the macro to your hotbar before an update, drag it again to get the newest version.
 
 ## License
 
