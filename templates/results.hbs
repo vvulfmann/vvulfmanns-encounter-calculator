@@ -32,14 +32,7 @@
     </tbody>
   </table>
 
-  <table>
-    <thead>
-      <tr><th>{{localize "VVEC.Party"}}</th><th>{{localize "VVEC.Column.Level"}}</th></tr>
-    </thead>
-    <tbody>
-      {{#each party}}<tr><td>{{name}}</td><td>{{level}}</td></tr>{{/each}}
-    </tbody>
-  </table>
+  <p>{{averageLevel}}</p>
 
   {{#if skipped}}<p class="hint">{{localize "VVEC.NotCounted"}} {{skipped}}</p>{{/if}}
 

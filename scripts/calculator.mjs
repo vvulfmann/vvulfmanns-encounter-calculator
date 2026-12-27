@@ -14,7 +14,6 @@ export async function calculateEncounter() {
     const answer = await askParty();
     if (!answer) return;
     selection.party = uniformParty(answer.size, answer.level);
-    selection.typedParty = answer;
   }
 
   await EncounterResults.show(selection);

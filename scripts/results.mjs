@@ -27,7 +27,7 @@ export class EncounterResults extends HandlebarsApplicationMixin(ApplicationV2) 
 
   async _prepareContext() {
     const number = new Intl.NumberFormat(game.i18n.lang);
-    const { monsters, party, allies, skipped, typedParty } = this.#selection;
+    const { monsters, party, allies, skipped } = this.#selection;
     const includeAllies = game.settings.get(MODULE_ID, "includeAllies");
     const result = calculate({
       monsters, party, allies, includeAllies,
@@ -57,9 +57,7 @@ export class EncounterResults extends HandlebarsApplicationMixin(ApplicationV2) 
       }),
       warnings: result.warnings.map(w => localize(`VVEC.Warning.${w}`)),
       monsters: monsters.map(describe),
-      party: typedParty
-        ? [{ name: format(typedParty.size === 1 ? "VVEC.TypedPartyOne" : "VVEC.TypedParty", typedParty), level: typedParty.level }]
-        : party,
+      averageLevel: format("VVEC.AverageLevel", { level: result.partyLevel }),
       allies: allies.map(describe),
       includeAllies,
       skipped: skipped.join(", "),

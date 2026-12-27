@@ -67,5 +67,5 @@ export function calculate({ monsters, party, allies = [], includeAllies = false,
   if (monsters.some(m => m.cr > partyLevel)) warnings.push("highCR");
   if (monsters.filter(m => m.cr === 0).length > 2) warnings.push("manyCRZero");
 
-  return { totalXP, allyXP, budgets, rating, warnings };
+  return { totalXP, allyXP, budgets, rating, warnings, partyLevel };
 }
