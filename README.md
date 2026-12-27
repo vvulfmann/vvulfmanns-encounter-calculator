@@ -1,6 +1,6 @@
 # VVulfmann's Encounter Calculator
 
-Select tokens, run a macro, and see how hard the fight is using the 2024 XP budget rules.
+Dynamically calculate an encounter difficulty by selecting tokens on the map. Supports the D&D 5.5e (2024) encounter budget mechanics.
 
 ## Installation
 
