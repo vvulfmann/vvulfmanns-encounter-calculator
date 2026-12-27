@@ -1,5 +1,6 @@
 import { calculate, TIERS } from "./math.mjs";
 import { MODULE_ID } from "./settings.mjs";
+import { localize, format } from "./i18n.mjs";
 
 const { ApplicationV2, HandlebarsApplicationMixin } = foundry.applications.api;
 const APP_ID = "vvec-results";
@@ -25,7 +26,6 @@ export class EncounterResults extends HandlebarsApplicationMixin(ApplicationV2) 
   }
 
   async _prepareContext() {
-    const { localize, format } = game.i18n;
     const number = new Intl.NumberFormat(game.i18n.lang);
     const { monsters, party, allies, typedParty } = this.#selection;
     const includeAllies = game.settings.get(MODULE_ID, "includeAllies");

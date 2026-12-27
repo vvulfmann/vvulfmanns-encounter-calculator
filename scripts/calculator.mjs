@@ -1,10 +1,10 @@
 import { sortTokens, uniformParty } from "./math.mjs";
 import { MODULE_ID } from "./settings.mjs";
 import { EncounterResults } from "./results.mjs";
+import { localize } from "./i18n.mjs";
 
 /** What the macro runs: rate the encounter made up of the selected tokens. */
 export async function calculateEncounter() {
-  const { localize } = game.i18n;
   if (!game.user.isGM) return void ui.notifications.warn(localize("VVEC.Error.GMOnly"));
 
   const selection = sortTokens(canvas.tokens?.controlled ?? []);
@@ -22,7 +22,6 @@ export async function calculateEncounter() {
 
 /** Ask for party size and level when no character tokens are selected. Resolves null if closed. */
 async function askParty() {
-  const { localize } = game.i18n;
   const size = game.settings.get(MODULE_ID, "partySize");
   const level = game.settings.get(MODULE_ID, "partyLevel");
   const result = await foundry.applications.api.DialogV2.input({
