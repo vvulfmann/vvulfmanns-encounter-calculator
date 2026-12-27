@@ -2,6 +2,7 @@
   <header class="vvec-rating vvec-{{rating}}">
     <h2>{{ratingLabel}}</h2>
     <p>{{total}}</p>
+    <p class="vvec-level">{{averageLevel}}</p>
   </header>
 
   <table class="vvec-budgets">
@@ -31,8 +32,6 @@
       {{#each monsters}}<tr><td>{{name}}</td><td>{{cr}}</td><td>{{xp}}</td></tr>{{/each}}
     </tbody>
   </table>
-
-  <p>{{averageLevel}}</p>
 
   {{#if skipped}}<p class="hint">{{localize "VVEC.NotCounted"}} {{skipped}}</p>{{/if}}
 
