@@ -21,9 +21,7 @@ Requires Foundry VTT v14 and the dnd5e system 6.0 or newer.
 
 If no characters are selected, it asks for the party size and level.
 
-The window shows the total monster XP, the Low, Moderate and High budgets for your party, and each creature
-counted. A fight over the High budget shows as **Extreme**. Run the macro again after you change your
-selection.
+Running the macro opens a window which displays the encounter difficulty based on Low, Moderate, and High budgets for the selected heroes.
 
 A few things to know:
 
