@@ -7,7 +7,7 @@ import { localize } from "./i18n.mjs";
 export async function calculateEncounter() {
   if (!game.user.isGM) return void ui.notifications.warn(localize("VVEC.Error.GMOnly"));
 
-  const selection = sortTokens(canvas.tokens?.controlled ?? []);
+  const selection = sortTokens(canvas?.tokens?.controlled ?? []);
   if (!selection.monsters.length) return void ui.notifications.error(localize("VVEC.Error.NoMonsters"));
 
   if (!selection.party.length) {

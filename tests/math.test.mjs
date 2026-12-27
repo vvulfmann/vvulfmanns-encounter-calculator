@@ -81,3 +81,10 @@ test("a monster with no CR is flagged", () => {
   const result = calculate({ monsters: [{ cr: null, xp: 0 }], party: uniformParty(4, 5), table });
   assert.deepEqual(result.warnings, ["noCR"]);
 });
+
+test("the high-CR warning compares against the unrounded average level", () => {
+  const party = [{ level: 1 }, { level: 8 }];
+  const result = calculate({ monsters: [{ cr: 5, xp: 1800 }], party, table });
+  assert.equal(result.partyLevel, 4.5);
+  assert.ok(result.warnings.includes("highCR"));
+});

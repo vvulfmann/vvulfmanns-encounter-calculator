@@ -63,7 +63,7 @@ export function calculate({ monsters, party, allies = [], includeAllies = false,
   // Without a CR the system gives no XP, so the total is lower than the fight really is.
   if (monsters.some(m => m.cr === null || m.cr === undefined)) warnings.push("noCR");
   if (monsters.length > 2 * levels.length) warnings.push("manyCreatures");
-  const partyLevel = Math.round(levels.reduce((a, b) => a + b, 0) / levels.length);
+  const partyLevel = levels.reduce((a, b) => a + b, 0) / levels.length;
   if (monsters.some(m => m.cr > partyLevel)) warnings.push("highCR");
   if (monsters.filter(m => m.cr === 0).length > 2) warnings.push("manyCRZero");
 

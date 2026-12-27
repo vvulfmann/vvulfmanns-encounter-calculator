@@ -57,7 +57,7 @@ export class EncounterResults extends HandlebarsApplicationMixin(ApplicationV2) 
       }),
       warnings: result.warnings.map(w => localize(`VVEC.Warning.${w}`)),
       monsters: monsters.map(describe),
-      averageLevel: format("VVEC.AverageLevel", { level: result.partyLevel }),
+      averageLevel: format("VVEC.AverageLevel", { level: new Intl.NumberFormat(game.i18n.lang, { maximumFractionDigits: 1 }).format(result.partyLevel) }),
       allies: allies.map(describe),
       includeAllies,
       skipped: skipped.join(", "),
