@@ -16,7 +16,7 @@ Requires Foundry VTT v14 and the dnd5e system 6.0 or newer.
 
 1. Turn on the module, open the **VVulfmann's Encounter Calculator** compendium, and drag the
    **VVulfmann's Encounter Calculator** macro to your hotbar.
-2. On a map scene, select one or more friendly actor tokens and one or more monster tokens.
+2. On a map scene, select one or more friendly character tokens and one or more monster tokens.
 3. Run the macro.
 
 If no characters are selected, it asks for the party size and level.
