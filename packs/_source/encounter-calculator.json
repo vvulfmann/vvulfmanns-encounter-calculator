@@ -1,0 +1,12 @@
+{
+  "_id": "vvecCalculator01",
+  "_key": "!macros!vvecCalculator01",
+  "name": "VVulfmann's Encounter Calculator",
+  "type": "script",
+  "scope": "global",
+  "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
+  "command": "game.modules.get(\"vvulfmanns-encounter-calculator\").api.calculateEncounter();",
+  "ownership": { "default": 0 },
+  "folder": null,
+  "flags": {}
+}

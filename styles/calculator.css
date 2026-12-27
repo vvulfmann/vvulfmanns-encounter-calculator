@@ -1,0 +1,16 @@
+#vvec-results .vvec-body { display: flex; flex-direction: column; gap: 0.75rem; max-height: 75vh; overflow-y: auto; }
+#vvec-results h2, #vvec-results p, #vvec-results table { margin: 0; }
+#vvec-results .vvec-rating { text-align: center; border-bottom: 3px solid var(--vvec-tone); padding-bottom: 0.5rem; }
+#vvec-results .vvec-rating h2 { border: none; color: var(--vvec-tone); font-size: var(--font-size-24, 1.5rem); }
+#vvec-results .vvec-dot { opacity: 0.5; margin: 0 0.4rem; }
+#vvec-results .vvec-low { --vvec-tone: #3f9c5a; }
+#vvec-results .vvec-moderate { --vvec-tone: #c89b1d; }
+#vvec-results .vvec-high { --vvec-tone: #d9701e; }
+#vvec-results .vvec-beyond { --vvec-tone: #c0392b; }
+#vvec-results td, #vvec-results th { text-align: left; padding: 0.2rem 0.5rem; overflow-wrap: anywhere; }
+#vvec-results td:not(:first-child), #vvec-results th:not(:first-child) { overflow-wrap: normal; white-space: nowrap; }
+#vvec-results .vvec-current td { font-weight: bold; }
+#vvec-results .vvec-over { color: #c0392b; }
+#vvec-results .vvec-warnings { list-style: none; margin: 0; padding: 0; }
+#vvec-results .vvec-allies { display: flex; align-items: center; gap: 0.4rem; }
+#vvec-results .vvec-ignored { opacity: 0.55; }
